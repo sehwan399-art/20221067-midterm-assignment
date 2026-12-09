@@ -1,0 +1,6 @@
+{
+  "appId": "com.signswipe.korea",
+  "appName": "한국의 간판들",
+  "webDir": "dist",
+  "android": {"backgroundColor": "#f4f4ee"}
+}

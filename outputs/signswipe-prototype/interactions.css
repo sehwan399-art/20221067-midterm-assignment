@@ -1,0 +1,9 @@
+button,.deck[onclick],[role=button][onclick]{-webkit-tap-highlight-color:transparent;transform-origin:center;transition:scale .12s cubic-bezier(.2,.8,.2,1),filter .12s ease,background-color .18s ease}
+.touch-held:not(:disabled){scale:.95;filter:brightness(.92)}
+.tap-confirmed:not(:disabled){animation:button-confirm .18s cubic-bezier(.2,.8,.2,1) both}
+/* Individual scale preserves the play button's translateX positioning. */
+@keyframes button-confirm{0%{scale:.95;filter:brightness(.9)}40%{scale:.94;filter:brightness(.92)}100%{scale:1;filter:brightness(1)}}
+.screen-enter{animation:screen-arrive .22s cubic-bezier(.2,.8,.2,1) both}
+@keyframes screen-arrive{from{opacity:.6;translate:0 5px}to{opacity:1;translate:0 0}}
+.reduce-motion .touch-held{scale:1;filter:brightness(.92)}
+@media(prefers-reduced-motion:reduce){.touch-held{scale:1}.tap-confirmed,.screen-enter{animation:none!important}}
